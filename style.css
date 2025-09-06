@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #ff9a9a;
+}
+
+.gallery-container {
+      max-width: 1550px;
+      padding: 20px;
+      background-color: #e4ff9a;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px; /* space between photos */
+      box-sizing: border-box;
+    }
+
+    .gallery-container img {
+      width: calc((100% - 80px) / 4); /* 5 images per row, 4 gaps of 20px = 80px */
+      height: 175px;
+      object-fit: cover;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-container img:hover {
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 900px) {
+      .gallery-container img {
+        width: calc((100% - 60px) / 4); /* fallback for smaller screens */
+      }
+    }
+
+    @media (max-width: 700px) {
+      .gallery-container img {
+        width: calc((100% - 40px) / 3);
+      }
+    }
+
+    @media (max-width: 500px) {
+      .gallery-container img {
+        width: calc((100% - 20px) / 2);
+      }
+    }
+
+header {
+      
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #507d2a; /* sap green */
+      color: #802222;
+      box-shadow: 0 2px 8px rgb(241, 231, 231);
+    }
+
+    header h1 {
+      font-size: 26px;
+      color:#e4ff9a;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    #logo {
+      height: 40px; /* smaller and elegant */
+      width: auto;
+      object-fit: contain;
+      border-radius: 50px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      #logo {
+        height: 35px;
+      }
+    }
+
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  height: 500px;
+  width: 500px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px 30px;
+  background-color: #507d2a; /* sap green */
+  color:#e4ff9a;
+  box-shadow: 0 2px 8px rgb(241, 231, 231);
+}
+
+#services{
+  padding: 25px;
+  background-color: #e4ff9a;
+  color: #26440e;
+}
+
+#contact {
+  padding: 25px;
+  background-color: #e4ff9a;
+  color: #26440e;
+}
+
+#location {
+  padding: 25px;
+  background-color: #e4ff9a;
+  color: #26440e;
+}
+
